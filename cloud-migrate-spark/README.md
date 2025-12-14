@@ -1,4 +1,7 @@
-# Welcome to your Lovable project
+# Cloud Migration Simulator
+
+## About
+This project is a cloud migration simulator built with React, TypeScript, Vite, and ShadCN UI. It provides an interactive tool to simulate and compare different cloud migration strategies, including the 6Rs (Retire, Retain, Rehost, Refactor, Repurchase, Rebuild) framework. Users can explore migration scenarios, view comparisons, and understand the implications of various cloud migration approaches.
 
 ## Project info
 
